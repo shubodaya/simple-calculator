@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="calculator-shell" aria-label="Simple calculator">
+      <section class="calculator" aria-labelledby="calculator-title">
+        <div class="calculator__header">
+          <p class="eyebrow">Calculator</p>
+          <h1 id="calculator-title">Simple Calculator</h1>
+        </div>
+
+        <output class="display" id="display" aria-live="polite">0</output>
+
+        <div class="keypad" role="group" aria-label="Calculator keys">
+          <button class="key key--utility" type="button" data-action="clear">C</button>
+          <button class="key key--operator" type="button" data-operator="/">/</button>
+          <button class="key key--operator" type="button" data-operator="*">*</button>
+          <button class="key key--operator" type="button" data-operator="-">-</button>
+
+          <button class="key" type="button" data-number="7">7</button>
+          <button class="key" type="button" data-number="8">8</button>
+          <button class="key" type="button" data-number="9">9</button>
+          <button class="key key--operator" type="button" data-operator="+">+</button>
+
+          <button class="key" type="button" data-number="4">4</button>
+          <button class="key" type="button" data-number="5">5</button>
+          <button class="key" type="button" data-number="6">6</button>
+          <button class="key key--equals" type="button" data-action="equals">=</button>
+
+          <button class="key" type="button" data-number="1">1</button>
+          <button class="key" type="button" data-number="2">2</button>
+          <button class="key" type="button" data-number="3">3</button>
+
+          <button class="key key--zero" type="button" data-number="0">0</button>
+          <button class="key" type="button" data-action="decimal">.</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
